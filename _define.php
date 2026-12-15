@@ -21,7 +21,7 @@ $this->registerModule(
     'Last blog update',
     'Show the dates of last updates of your blog in a widget',
     'Jean-Christian Denis, Pierre Van Glabeke',
-    '2026.11.15.1',
+    '2026.12.15',
     [
         'requires'    => [['core', '2.39']],
         'permissions' => 'My',

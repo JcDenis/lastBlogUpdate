@@ -1,3 +1,7 @@
+lastBlogUpdate 2026.12.15
+===========================================================
+* [fix] Valid version number (1 to 3 numbers) for the Dotclear repository
+
 lastBlogUpdate 2026.11.15.1 - 2026.11.15
 ===========================================================
 * [lang] Do not override core translations
