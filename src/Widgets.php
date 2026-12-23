@@ -143,7 +143,7 @@ class Widgets
 
         # Post
         if ($w->get('post_show') && $w->get('post_text')) {
-            $rs = App::blog()->getPosts(['limit' => 1, 'no_content' => true]);
+            $rs = App::blog()->getPosts(['order' => 'post_upddt DESC', 'limit' => 1, 'no_content' => true]);
             if (!$rs->isEmpty()) {
                 $title = is_string($w->get('post_title')) && !empty($w->get('post_title')) ? sprintf('<strong>%s</strong>', Html::escapeHTML($w->get('post_title'))) : '';
                 $text  = is_string($w->get('post_text')) ? Date::str($w->get('post_text'), strtotime($rs->strField('post_upddt')), $tz) : '';
@@ -156,7 +156,7 @@ class Widgets
 
         # Comment
         if ($w->get('comment_show') && $w->get('comment_text')) {
-            $rs = App::blog()->getComments(['limit' => 1, 'no_content' => true]);
+            $rs = App::blog()->getComments(['order' => 'comment_upddt DESC', 'limit' => 1, 'no_content' => true]);
             if (!$rs->isEmpty()) {
                 $title = is_string($w->get('comment_title')) && !empty($w->get('comment_title')) ? sprintf('<strong>%s</strong>', Html::escapeHTML($w->get('comment_title'))) : '';
                 $text  = is_string($w->get('comment_text')) ? Date::str($w->get('comment_text'), (int) strtotime($rs->strField('comment_upddt')), $tz) : '';
