@@ -1,3 +1,8 @@
+lastBlogUpdate 2026.12.23
+===========================================================
+* [fix] Entries and comments lines follow the last updated one (#3)
+* [refactor] Apply Rector suggestions
+
 lastBlogUpdate 2026.12.15
 ===========================================================
 * [fix] Valid version number (1 to 3 numbers) for the Dotclear repository
