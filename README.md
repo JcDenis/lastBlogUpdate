@@ -17,7 +17,7 @@ A [user guide in French](https://github.com/JcDenis/lastBlogUpdate/blob/master/d
 ## REQUIREMENTS
 
 * Dotclear 2.39
-* PHP 8.1+
+* PHP 8.2+
 * Dotclear permissions to manage widgets
 
 ## USAGE
