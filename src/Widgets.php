@@ -130,8 +130,11 @@ class Widgets
         || !$w->get('blog_text') && !$w->get('post_text') && !$w->get('comment_text') && !$w->get('media_text')) {
             return '';
         }
-
-        $blog = $post = $comment = $media = $addons = '';
+        $blog = '';
+        $post = '';
+        $comment = '';
+        $media = '';
+        $addons = '';
         $tz   = is_string(App::blog()->settings()->get('system')->get('blog_timezone')) ? App::blog()->settings()->get('system')->get('blog_timezone') : 'UTC';
 
         # Blog
